@@ -4,8 +4,6 @@ match_schemes(profile, schemes) -> list of schemes the student may get.
 
 profile: {"class_level": int|None, "income": int|None,
           "category": str|None, "state": str}
-Scheme income rules: "incomeLimit" = at most this much, "incomeMin" = strictly
-more than this (used for freeship schemes that start above a limit).
 A scheme is DROPPED only when a known profile value clearly fails a rule.
 If a profile value is missing (None), the scheme is kept and the field name
 is added to "needsCheck" so the app can say "check details".
@@ -39,14 +37,11 @@ def match_schemes(profile: dict, schemes: list) -> list:
             elif not (lo <= level <= hi):
                 continue
 
-        limit = s.get("incomeLimit")   # income must be <= limit
-        floor = s.get("incomeMin")     # income must be > floor ("above 2.5 lakh")
-        if limit is not None or floor is not None:
+        limit = s.get("incomeLimit")
+        if limit is not None:
             if income is None:
                 needs.append("income")
-            elif limit is not None and income > limit:
-                continue
-            elif floor is not None and income <= floor:
+            elif income > limit:
                 continue
 
         cats = s.get("categories") or []
