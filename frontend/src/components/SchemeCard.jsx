@@ -33,6 +33,11 @@ export default function SchemeCard({ t, lang, scheme, onListen, onOpen }) {
           </span>
         ))}
       </div>
+      {(loc.note || scheme.note) && (
+        <p className="mt-3 rounded-lg border border-amber-ink/30 bg-amber-soft p-3 text-base text-ink">
+          ℹ️ {loc.note || scheme.note}
+        </p>
+      )}
       <button onClick={onListen} className="mt-3 flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-wash text-lg font-bold text-navy">
         <Icon name="volume_up" /> {t.listen}
       </button>

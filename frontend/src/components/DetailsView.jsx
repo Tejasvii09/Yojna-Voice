@@ -32,6 +32,11 @@ export default function DetailsView({ t, lang, scheme, onBack, onListen }) {
         <p className="mt-1 text-base text-slate-700"><b>{t.department}:</b> {scheme.department}</p>
       </section>
 
+      {(loc.note || scheme.note) && (
+        <p className="rounded-lg border border-amber-ink/30 bg-amber-soft p-3 text-base text-ink">
+          ℹ️ {loc.note || scheme.note}
+        </p>
+      )}
       <button onClick={onListen} className="flex h-12 items-center justify-center gap-2 rounded-lg bg-wash text-lg font-bold text-navy">
         <Icon name="volume_up" /> {t.listen}
       </button>
