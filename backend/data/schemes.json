@@ -6,8 +6,12 @@
     "minLevel": 12,
     "maxLevel": 15,
     "incomeLimit": 250000,
-    "categories": ["SC"],
-    "states": ["Maharashtra"],
+    "categories": [
+      "SC"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
     "documents": [
       "Income certificate issued by Tahsildar",
       "Domicile certificate",
@@ -31,8 +35,12 @@
     "maxLevel": 15,
     "incomeLimit": null,
     "incomeMin": 250000,
-    "categories": ["SC"],
-    "states": ["Maharashtra"],
+    "categories": [
+      "SC"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
     "documents": [
       "Income certificate issued by Tahsildar",
       "Domicile certificate",
@@ -55,8 +63,12 @@
     "minLevel": 12,
     "maxLevel": 15,
     "incomeLimit": 250000,
-    "categories": ["ST"],
-    "states": ["Maharashtra"],
+    "categories": [
+      "ST"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
     "documents": [
       "Income certificate issued by Tahsildar",
       "Domicile certificate",
@@ -80,8 +92,12 @@
     "maxLevel": 15,
     "incomeLimit": null,
     "incomeMin": 250000,
-    "categories": ["ST"],
-    "states": ["Maharashtra"],
+    "categories": [
+      "ST"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
     "documents": [
       "Income certificate issued by Tahsildar",
       "Domicile certificate",
@@ -104,8 +120,12 @@
     "minLevel": 12,
     "maxLevel": 15,
     "incomeLimit": 800000,
-    "categories": ["General"],
-    "states": ["Maharashtra"],
+    "categories": [
+      "General"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
     "documents": [
       "Income certificate issued by Tahsildar",
       "Domicile certificate",
@@ -118,6 +138,39 @@
     "sourceUrl": "https://mahadbt.maharashtra.gov.in/",
     "sourceNote": "From a MahaDBT scholarship circular (undated). Confirm on the portal before release.",
     "note": "Applies after admission through the CAP round (professional and technical courses). Minimum 75% attendance is required. Only 2 children per family can benefit.",
+    "applyUrl": "https://mahadbt.maharashtra.gov.in/",
+    "i18n": {}
+  },
+  {
+    "id": "mh-obc-post-matric",
+    "name": "Post-Matric Scholarship for OBC students (Maharashtra)",
+    "benefit": "Monthly maintenance allowance (about ₹90 to ₹425 per month, depending on course group and hostel or day scholar) plus tuition fee and exam fee benefit. Girl students get 100% benefit as per the GR dated 8 July 2024.",
+    "minLevel": 11,
+    "maxLevel": 15,
+    "incomeLimit": 250000,
+    "categories": [
+      "OBC"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "documents": [
+      "Caste certificate (issued by the Government of Maharashtra)",
+      "Income certificate or income declaration",
+      "Caste validity certificate (needed for professional courses)",
+      "SSC or HSC marksheet, or last exam marksheet",
+      "Leaving certificate",
+      "Ration card (to show number of children in the family)",
+      "Parents' declaration about number of children getting the benefit",
+      "Gap certificate (only if you had a gap in studies)",
+      "Death certificate of father or guardian (only if applicable)"
+    ],
+    "department": "VJNT, OBC and SBC Welfare Department",
+    "lastDate": null,
+    "lastVerified": "2026-11-28",
+    "sourceUrl": "https://mahadbt.maharashtra.gov.in/",
+    "sourceNote": "From the scheme page text (About Scheme / Eligibility / Documents Required). Scheme title and page URL not recorded; confirm on the portal.",
+    "note": "Students in professional courses must come through the CAP round. 75% attendance is mandatory. Boys: only 2 children per family can benefit; any number of girls.",
     "applyUrl": "https://mahadbt.maharashtra.gov.in/",
     "i18n": {}
   }
