@@ -102,7 +102,7 @@ Post-matric and freeship schemes from MahaDBT for SC, ST and OBC students, and t
 
 ## Team
 
-Sanket Mohite (frontend, extraction, eligibility, scheme data) 
+@sanket Mohite(frontend, extraction, eligibility, scheme data) 
 Tejasvi (backend setup, Docker).
 
-## License
+
