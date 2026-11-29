@@ -9,7 +9,7 @@ Returns:
 
 class_level: 8-12 = school class, 13 = Diploma/ITI, 14 = UG, 15 = PG.
 income: yearly family income in rupees.
-category: General / OBC / SC / ST / Other.
+category: General / OBC / SC / ST / EWS / SEBC / Other.
 """
 import re
 
@@ -174,12 +174,16 @@ def parse_category(tokens):
         return "SC"
     if s & _set("obc", "ओबीसी", "backward"):
         return "OBC"
+    if s & _set("sebc", "एसईबीसी"):
+        return "SEBC"
+    if s & _set("ews", "ईडब्ल्यूएस"):
+        return "EWS"
     for i, tok in enumerate(tokens):
         if tok == "st" and not _is_ordinal_suffix(tokens, i):
             return "ST"  # "st" alone, but not "1st" / "21st"
     if s & _set("general", "open", "जनरल", "सामान्य", "खुला", "खुल्या", "ओपन"):
         return "General"
-    if s & _set("vjnt", "vj", "nt", "sbc", "ews", "ईडब्ल्यूएस", "विमुक्त", "भटक्या"):
+    if s & _set("vjnt", "vj", "nt", "sbc", "विमुक्त", "भटक्या"):
         return "Other"
     return None
 

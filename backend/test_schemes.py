@@ -6,7 +6,7 @@ from pathlib import Path
 DATA = json.loads((Path(__file__).parent / "data" / "schemes.json").read_text(encoding="utf-8"))
 REQUIRED = ["id", "name", "benefit", "minLevel", "maxLevel", "categories", "states",
             "documents", "department", "lastDate", "lastVerified", "sourceUrl", "applyUrl"]
-CATEGORIES = {"General", "OBC", "SC", "ST", "Other"}
+CATEGORIES = {"General", "OBC", "SC", "ST", "EWS", "SEBC", "Other"}
 
 
 class SchemeDataTests(unittest.TestCase):
@@ -45,6 +45,14 @@ class SchemeDataTests(unittest.TestCase):
                 if "documents" in loc:
                     self.assertEqual(len(loc["documents"]), len(s["documents"]),
                                      f"{s['id']} {lang}: translated documents count differs")
+
+    def test_ews_student_matches_ebc_schemes(self):
+        from eligibility import match_schemes
+        profile = {"class_level": 12, "income": 500000, "category": "EWS", "state": "Maharashtra"}
+        ids = [s["id"] for s in match_schemes(profile, DATA)]
+        self.assertIn("mh-ebc-shahu-maharaj", ids)
+        self.assertIn("mh-ebc-dhe", ids)
+        self.assertNotIn("mh-obc-post-matric", ids)
 
     def test_last_date_is_null_or_iso(self):
         for s in DATA:
