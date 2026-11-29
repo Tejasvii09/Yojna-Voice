@@ -216,12 +216,14 @@
   {
     "id": "mh-ebc-shahu-maharaj",
     "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojana (EBC)",
-    "benefit": "Tuition fee and examination fee benefit for open or general category students. Check the portal for the exact share.",
+    "benefit": "Tuition fee and examination fee benefit for Open, SEBC and EWS category students. Check the portal for the exact share.",
     "minLevel": 12,
     "maxLevel": 15,
     "incomeLimit": 800000,
     "categories": [
-      "General"
+      "General",
+      "SEBC",
+      "EWS"
     ],
     "states": [
       "Maharashtra"
@@ -236,13 +238,13 @@
     "lastDate": null,
     "lastVerified": "2026-11-29",
     "sourceUrl": "https://mahadbt2.maharashtra.gov.in/",
-    "sourceNote": "From a MahaDBT scholarship circular (undated). Confirm on the portal before release.",
+    "sourceNote": "From a MahaDBT scholarship circular (undated). Confirm on the portal before release. Categories (Open, SEBC, EWS) from a 2023 DTE circular.",
     "note": "Applies after admission through the CAP round (professional and technical courses). Minimum 75% attendance is required. Only 2 children per family can benefit.",
     "applyUrl": "https://mahadbt2.maharashtra.gov.in/",
     "i18n": {
       "mr": {
         "name": "राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क शिष्यवृत्ती योजना (EBC)",
-        "benefit": "खुल्या प्रवर्गातील विद्यार्थ्यांसाठी शिक्षण शुल्क व परीक्षा शुल्कात सवलत. नेमका हिस्सा पोर्टलवर तपासा.",
+        "benefit": "खुला, SEBC आणि EWS प्रवर्गातील विद्यार्थ्यांसाठी शिक्षण शुल्क व परीक्षा शुल्कात सवलत. नेमका हिस्सा पोर्टलवर तपासा.",
         "note": "हे CAP फेरीद्वारे प्रवेश घेतलेल्या (व्यावसायिक व तांत्रिक अभ्यासक्रम) विद्यार्थ्यांसाठी लागू आहे. किमान 75% उपस्थिती आवश्यक. कुटुंबातील फक्त 2 मुलांना लाभ मिळतो.",
         "documents": [
           "तहसीलदारांनी दिलेला उत्पन्नाचा दाखला",
@@ -254,7 +256,7 @@
       },
       "hi": {
         "name": "राजर्षि छत्रपति शाहू महाराज शिक्षण शुल्क छात्रवृत्ति योजना (EBC)",
-        "benefit": "सामान्य (खुली) श्रेणी के विद्यार्थियों के लिए शिक्षण शुल्क और परीक्षा शुल्क में सहायता। कितना हिस्सा मिलेगा, यह पोर्टल पर देखें।",
+        "benefit": "सामान्य (खुली), SEBC और EWS श्रेणी के विद्यार्थियों के लिए शिक्षण शुल्क और परीक्षा शुल्क में सहायता। कितना हिस्सा मिलेगा, यह पोर्टल पर देखें।",
         "note": "यह CAP राउंड से प्रवेश लेने वाले (व्यावसायिक और तकनीकी पाठ्यक्रम) विद्यार्थियों पर लागू है। कम से कम 75% उपस्थिति ज़रूरी है। परिवार के केवल 2 बच्चों को लाभ मिलता है।",
         "documents": [
           "तहसीलदार द्वारा जारी आय प्रमाण पत्र",
@@ -331,6 +333,70 @@
           "पिता या अभिभावक का मृत्यु प्रमाण पत्र (लागू होने पर)"
         ],
         "department": "VJNT, OBC एवं SBC कल्याण विभाग"
+      }
+    }
+  },
+  {
+    "id": "mh-ebc-dhe",
+    "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojana (Directorate of Higher Education)",
+    "benefit": "Tuition fee and exam fee benefit for family income up to 8 lakh. Non-professional courses: 100% for girls and boys. Professional courses: girls 100%; boys 50% or 100% depending on income and type of college. Check the portal for exact figures.",
+    "minLevel": 12,
+    "maxLevel": 15,
+    "incomeLimit": 800000,
+    "categories": [
+      "General",
+      "SEBC",
+      "EWS"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "documents": [
+      "Domicile certificate issued by an authorised official",
+      "Previous year's annual income certificate issued by an authorised official",
+      "Family declaration about the two children getting the benefit",
+      "Attendance certificate",
+      "Previous year's marksheet",
+      "CAP-related document (only for B.Ed, Law, B.P.Ed, M.P.Ed)",
+      "Gap-related document (only if there was a gap in studies)"
+    ],
+    "department": "Directorate of Higher Education",
+    "lastDate": null,
+    "lastVerified": "2026-11-29",
+    "sourceUrl": "https://mahadbt2.maharashtra.gov.in/",
+    "sourceNote": "From the scheme page text (Directorate of Higher Education). Page URL not recorded; confirm on the portal.",
+    "note": "Applies after admission to a Directorate of Higher Education course (professional or non-professional). Only the first 2 children of a family are eligible. Not for distance, virtual or part-time courses, and not together with another scholarship.",
+    "applyUrl": "https://mahadbt2.maharashtra.gov.in/",
+    "i18n": {
+      "mr": {
+        "name": "राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क शिष्यवृत्ती योजना (उच्च शिक्षण संचालनालय)",
+        "benefit": "कुटुंबाचे उत्पन्न 8 लाखांपर्यंत असल्यास शिक्षण शुल्क व परीक्षा शुल्क सवलत. बिगर-व्यावसायिक अभ्यासक्रम: मुली व मुले दोघांना 100%. व्यावसायिक अभ्यासक्रम: मुलींना 100%; मुलांना उत्पन्न आणि महाविद्यालयाच्या प्रकारानुसार 50% किंवा 100%. अचूक आकडे पोर्टलवर तपासा.",
+        "note": "उच्च शिक्षण संचालनालयाच्या अभ्यासक्रमात (व्यावसायिक किंवा बिगर-व्यावसायिक) प्रवेश घेतल्यानंतर लागू. कुटुंबातील पहिल्या 2 मुलांनाच लाभ. दूरशिक्षण, ऑनलाइन किंवा अर्धवेळ अभ्यासक्रमांसाठी नाही, आणि दुसऱ्या शिष्यवृत्तीसोबत नाही.",
+        "documents": [
+          "अधिकृत अधिकाऱ्याने दिलेले अधिवास प्रमाणपत्र (डोमिसाइल)",
+          "अधिकृत अधिकाऱ्याने दिलेला मागील वर्षाचा उत्पन्नाचा दाखला",
+          "लाभ घेणाऱ्या 2 मुलांबाबत कुटुंबाचे घोषणापत्र",
+          "उपस्थिती प्रमाणपत्र",
+          "मागील वर्षाची गुणपत्रिका",
+          "CAP संबंधित कागदपत्र (फक्त B.Ed, कायदा, B.P.Ed, M.P.Ed साठी)",
+          "शिक्षणातील खंडाशी संबंधित कागदपत्र (खंड पडला असल्यास)"
+        ],
+        "department": "उच्च शिक्षण संचालनालय"
+      },
+      "hi": {
+        "name": "राजर्षि छत्रपति शाहू महाराज शिक्षण शुल्क छात्रवृत्ति योजना (उच्च शिक्षा संचालनालय)",
+        "benefit": "परिवार की आमदनी 8 लाख तक होने पर शिक्षण शुल्क और परीक्षा शुल्क में सहायता। गैर-व्यावसायिक पाठ्यक्रम: लड़कियों और लड़कों दोनों को 100%। व्यावसायिक पाठ्यक्रम: लड़कियों को 100%; लड़कों को आमदनी और कॉलेज के प्रकार के अनुसार 50% या 100%। सटीक आंकड़े पोर्टल पर देखें।",
+        "note": "उच्च शिक्षा संचालनालय के पाठ्यक्रम (व्यावसायिक या गैर-व्यावसायिक) में प्रवेश लेने के बाद लागू। परिवार के केवल पहले 2 बच्चों को लाभ। दूरस्थ, ऑनलाइन या अंशकालिक पाठ्यक्रमों के लिए नहीं, और किसी दूसरी छात्रवृत्ति के साथ नहीं।",
+        "documents": [
+          "अधिकृत अधिकारी द्वारा जारी अधिवास प्रमाण पत्र (डोमिसाइल)",
+          "अधिकृत अधिकारी द्वारा जारी पिछले साल का आय प्रमाण पत्र",
+          "लाभ लेने वाले 2 बच्चों के बारे में परिवार की घोषणा",
+          "उपस्थिति प्रमाण पत्र",
+          "पिछले साल की मार्कशीट",
+          "CAP से जुड़ा दस्तावेज़ (केवल B.Ed, कानून, B.P.Ed, M.P.Ed के लिए)",
+          "पढ़ाई में अंतराल से जुड़ा दस्तावेज़ (अंतराल होने पर)"
+        ],
+        "department": "उच्च शिक्षा संचालनालय"
       }
     }
   }

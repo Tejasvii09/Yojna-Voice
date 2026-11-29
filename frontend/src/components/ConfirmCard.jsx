@@ -3,7 +3,7 @@ import Icon from './Icon'
 import { levelLabel, rupees } from '../lib/format'
 
 const LEVELS = [8, 9, 10, 11, 12, 13, 14, 15]
-const CATEGORIES = ['General', 'OBC', 'SC', 'ST', 'Other']
+const CATEGORIES = ['General', 'OBC', 'SC', 'ST', 'EWS', 'SEBC', 'Other']
 
 export default function ConfirmCard({ t, lang, profile, transcript, onChange, onYes, onRespeak, onStartOver, onListen }) {
   const [editing, setEditing] = useState(null)

@@ -72,6 +72,11 @@ class ExtractTests(unittest.TestCase):
         self.assertEqual(run("class 10 scheduled tribe income 1 lakh")[2], "ST")
         self.assertEqual(run("class 10 open category income 1 lakh")[2], "General")
 
+    def test_ews_and_sebc(self):
+        self.assertEqual(run("class 12 EWS income 5 lakh"), (12, 500000, "EWS"))
+        self.assertEqual(run("I am in class 11, SEBC, income 4 lakh"), (11, 400000, "SEBC"))
+        self.assertEqual(run("बारावी, ईडब्ल्यूएस, उत्पन्न चार लाख")[2], "EWS")
+
     def test_missing_fields(self):
         r = extract_profile("which scholarship can I get", "en")
         self.assertEqual(r["missing"], ["class_level", "income", "category"])
