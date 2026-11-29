@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --color-canvas: #f8fafc;
+  --color-ink: #0f172a;
+  --color-navy: #1e40af;
+  --color-navy-deep: #00288e;
+  --color-electric: #2563eb;
+  --color-wash: #f0f5ff;
+  --color-line: #e2e8f0;
+  --color-amber-ink: #b45309;
+  --color-amber-soft: #fff4e5;
+  --color-emerald-ink: #059669;
+  --color-emerald-soft: #ecfdf5;
+}
+
+html, body { margin: 0; background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-sans); }
+
+.msym {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+.msym-fill { font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24; }
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.2), 0 8px 24px rgba(30, 64, 175, 0.3); }
+  50% { box-shadow: 0 0 0 18px rgba(37, 99, 235, 0.1), 0 8px 24px rgba(30, 64, 175, 0.3); }
+}
+.mic-glow { animation: glow 1.4s ease-in-out infinite; }
