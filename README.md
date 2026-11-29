@@ -22,7 +22,22 @@ A voice-first scholarship finder for students in Maharashtra. A student speaks o
 | Data | `backend/data/schemes.json` |
 | Packaging | Docker |
 
-## Run with Docker (recommended)
+## How to use
+
+1. Open http://localhost:3000.
+2. Pick a language (Marathi, Hindi or English).
+3. Tap the mic and say a sentence, or tap one of the demo examples.
+4. Check what the app understood and confirm it.
+5. Read or listen to the matching schemes, then open the official portal to apply.
+
+## Optional keys
+
+The app works with no keys and no `.env` file. The variables in `.env.example` only enable optional upgrades:
+
+- `SARVAM_API_KEY`, `BHASHINI_USER_ID`, `BHASHINI_API_KEY`: better speech-to-text for Indian languages. Without them, the browser's built-in speech is used.
+- `LLM_API_KEY`: reserved for optional AI help. Eligibility is always decided by code, never by AI.
+
+If a key is not set, the feature shows "key not set" and the rest of the app keeps working.## Run with Docker (recommended)
 
 ```bash
 git clone https://github.com/Tejasvii09/Yojna-Voice.git
@@ -102,7 +117,6 @@ Post-matric and freeship schemes from MahaDBT for SC, ST and OBC students, and t
 
 ## Team
 
-@sanket Mohite(frontend, extraction, eligibility, scheme data) 
-Tejasvi (backend setup, Docker).
-
+- Sanket Mohite: frontend, extraction, eligibility, scheme data
+- Tejasvi Dabade: backend setup, Docker, README
 
