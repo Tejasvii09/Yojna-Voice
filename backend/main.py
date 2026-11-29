@@ -28,7 +28,7 @@ class Profile(BaseModel):
     state: str = "Maharashtra"
 
 DEMO = [
-  {"lang": "mr", "text": "मी बारावीत आहे, आम्ही ओबीसी आहोत, आमचं वार्षिक उत्पन्न दोन लाख आहे, मला कोणती शिष्यवृत्ती मिळेल?"},
+  {"lang": "mr", "text": "मी बारावीत आहे, आम्ही ओबीसी आहोत, आमचं वार्षिक उत्पन्न दीड लाख आहे, मला कोणती शिष्यवृत्ती मिळेल?"},
   {"lang": "hi", "text": "मैं बारहवीं में हूँ, हम एससी हैं, हमारी सालाना आमदनी डेढ़ लाख है, मुझे कौन सी स्कॉलरशिप मिल सकती है?"},
   {"lang": "en", "text": "I am in Class 12, we are General category, family income is 3 lakh a year, which scholarship can I get?"},
 ]
