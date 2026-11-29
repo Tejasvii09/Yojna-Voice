@@ -108,7 +108,7 @@ export default function App() {
     setMessage('')
   }
 
-  const describe = (s) => `${schemeName(s)}. ${schemeBenefit(s)}. ${t.department}: ${s.department}`
+  const describe = (s) => `${schemeName(s)}. ${schemeBenefit(s)}. ${t.department}: ${s.i18n?.[lang]?.department || s.department}`
 
   return (
     <div className="min-h-screen bg-canvas">

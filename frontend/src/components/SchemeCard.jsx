@@ -14,7 +14,7 @@ export default function SchemeCard({ t, lang, scheme, onListen, onOpen }) {
     if (a && b) chips.push(['school', a === b ? a : `${a} – ${b}`])
   }
   if (scheme.incomeLimit) chips.push(['payments', '< ' + rupees(scheme.incomeLimit)])
-  if (scheme.department) chips.push(['account_balance', scheme.department])
+  if (loc.department || scheme.department) chips.push(['account_balance', loc.department || scheme.department])
 
   return (
     <article className="w-full rounded-2xl border-[1.5px] border-line bg-white p-4 shadow-sm">

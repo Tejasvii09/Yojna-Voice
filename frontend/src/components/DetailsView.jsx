@@ -5,8 +5,8 @@ import { rupees } from '../lib/format'
 export default function DetailsView({ t, lang, scheme, onBack, onListen }) {
   const [done, setDone] = useState({})
   const loc = scheme.i18n?.[lang] || {}
-  const docs = scheme.documents || []
-  const ready = docs.filter((d) => done[d]).length
+  const docs = loc.documents?.length === (scheme.documents || []).length ? loc.documents : scheme.documents || []
+  const ready = docs.filter((_, i) => done[i]).length
 
   return (
     <div className="flex w-full flex-col gap-4 pb-28">
@@ -29,7 +29,7 @@ export default function DetailsView({ t, lang, scheme, onBack, onListen }) {
         {scheme.incomeLimit && (
           <p className="mt-3 text-base text-slate-700">{t.income}: &lt; {rupees(scheme.incomeLimit)}</p>
         )}
-        <p className="mt-1 text-base text-slate-700"><b>{t.department}:</b> {scheme.department}</p>
+        <p className="mt-1 text-base text-slate-700"><b>{t.department}:</b> {loc.department || scheme.department}</p>
       </section>
 
       {(loc.note || scheme.note) && (
@@ -44,12 +44,12 @@ export default function DetailsView({ t, lang, scheme, onBack, onListen }) {
       <section>
         <h3 className="mb-2 text-xl font-bold">{t.documents}</h3>
         <div className="flex flex-col gap-2">
-          {docs.map((d) => (
-            <label key={d} className="flex min-h-14 cursor-pointer items-center gap-3 rounded-xl border border-line bg-white p-3 text-lg">
+          {docs.map((d, i) => (
+            <label key={i} className="flex min-h-14 cursor-pointer items-center gap-3 rounded-xl border border-line bg-white p-3 text-lg">
               <input
                 type="checkbox"
-                checked={!!done[d]}
-                onChange={(e) => setDone({ ...done, [d]: e.target.checked })}
+                checked={!!done[i]}
+                onChange={(e) => setDone({ ...done, [i]: e.target.checked })}
                 className="h-6 w-6 accent-navy"
               />
               <span className="flex-1">{d}</span>
